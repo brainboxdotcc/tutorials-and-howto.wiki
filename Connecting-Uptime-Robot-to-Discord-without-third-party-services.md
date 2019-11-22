@@ -1,6 +1,6 @@
 This tutorial will guide you through how to connect uptime robot to discord, providing nice looking notifications via a webhook without any third party services.
 
-There are many other ways to do this *with* third party services, most commonly by using a simple discord.js bot, or by using something suck as Pushbullet. If you don't feel the need for any such extra system in the way which you either need to pay for or maintain, then read on. This tutorial is for you.
+There are many other ways to do this *with* third party services, most commonly by using a simple discord.js bot, or by using a service such as *Pushbullet*. If you don't feel the need for any such extra system in the way which you either need to pay for or maintain, then read on. This tutorial is for you.
 
 
 <table>
