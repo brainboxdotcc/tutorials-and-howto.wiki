@@ -9,7 +9,7 @@ There are many other ways to do this *with* third party services, most commonly 
 <tr><td>Version</td><td>1.0</td></tr>
 <tr><td>Prerequisites</td><td>
 &bull; <a href="https://discordapp.com" target="_blank">Discord server</a> with manage webhooks permission<br />
-&bull; Free or Pro account with <a href="https://www.uptimerobot.com" target="_blank">Uptime Robot</a>
+&bull; Free or Pro account with <a href="https://www.uptimerobot.com" target="_blank">Uptime Robot</a><br />
 &bull; Some services you want monitored, and reported to discord channels!
 </td></tr>
 </table>
