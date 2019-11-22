@@ -7,6 +7,8 @@ There are many other ways to do this *with* third party services, most commonly 
 <tr><td>Difficulty Level</td><td>Easy</td></tr>
 <tr><td>Reading Time</td><td>Five minutes</td></tr>
 <tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Prerequisites</td><td>* Discord server with manage webhooks permission
+* Free or Pro account on Uptime Robot</td></tr>
 </table>
 
 ## Creating the Discord Webhook
