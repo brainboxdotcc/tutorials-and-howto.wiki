@@ -8,14 +8,101 @@ Firstly, you must create a webhook in discord. I chose to give mine the icon of 
 
 ## Creating the Uptime Robot Alert Contacts
 
-To make uptime robot talk to discord, you must now set up the webhook as **alert contacts** in the settings. Go into your settings on uptime robot and add two new alert contacts, both of type 'webhook'. Call one "``Discord (up, green)``" and the other "``Discord (down, red)``":
+To make uptime robot talk to discord, you must now set up the webhook as **alert contacts** in the settings. Go into your settings on uptime robot and add two new alert contacts, both of type 'webhook'. Call one "``Discord (up, green)``" and the other "``Discord (down, red)``".
 
 ![Discord Webhook](https://raw.githubusercontent.com/braindigitalis/tutorials-and-howto/master/webhook2.png)
 
+Note that we create **two** webhook alerts, one for up events and one for down events. This is because one of them has a duration field we can use and the other does not, and we want our down events to have a red border on the embed, and the up events to have a green border.
+
 Be sure to fill in the following details:
+
+## Alert Contact "Discord (down, red)"
+
+This  alert contact sends an embed with a red border and no duration field.
+
+| Field | Value |
+|-------|-------|
+| URL To Notify | Enter your discord webhook URL, but place ``?z&`` on the end of the webhook URL. This ensures it's unique so we can have two of them, one for up and one for down | 
+| Send As JSON | Check this Box |
+| Send default variables as form parameters | Uncheck this box |
+| Enable Notifications For | Only Down Events |
+| Get SSL expiration reminder notifications | Uncheck this, if available in your plan |
+
+### Post data (JSON format)
+
+```js
+{
+  "content": "",
+  "embeds": [
+    {
+      "author": {
+        "name": "Sporks Service Status",
+        "url": "<enter the url of your system>"
+      },
+      "title": "Service Status Announcement",
+      "url": "<enter the url of your system>",
+      "description": "Service ***monitorFriendlyName*** is ***alertTypeFriendlyName***",
+      "color": 16711680,
+      "fields": [ { "name": "Details", "value": "*alertDetails*"}
+      ]
+    }
+  ]
+}
+```
+
+## Alert Contact "Discord (up, green)"
+
+This alert contact sends a discord embed with a green border and a duration field.
+
+| Field | Value |
+|-------|-------|
+| URL To Notify | Enter your discord webhook URL, **as-is** without the ``?z&`` | 
+| Send As JSON | Check this Box |
+| Send default variables as form parameters | Uncheck this box |
+| Enable Notifications For | Only Up Events |
+| Get SSL expiration reminder notifications | Uncheck this, if available in your plan |
+
+### Post data (JSON format)
+
+```js
+{
+  "content": "",
+  "embeds": [
+    {
+      "author": {
+        "name": "Sporks Service Status",
+        "url": "<enter the url of your system>"
+      },
+      "title": "Service Status Announcement",
+      "url": "<enter the url of your system>",
+      "description": "Service ***monitorFriendlyName*** is ***alertTypeFriendlyName***",
+      "color": 65280,
+      "fields": [ { "name": "Details", "value": "*alertDetails*"},
+        {
+          "name": "Duration",
+          "value": "*alertDuration*",
+          "inline": true
+        }
+      ]
+    }
+  ]
+}
+```
+
+Once entered these will look similar to the screenshot below:
 
 ![Discord Webhook](https://raw.githubusercontent.com/braindigitalis/tutorials-and-howto/master/webhook3c.png)
 
 ## Assigning the Alert Contact to Monitors
 
+Once you have created these alert contacts you need to go into each monitor event in turn within your dashboard on uptime robot, and assign both alert contacts to the monitor as shown below:
+
+![Discord Webhook](https://raw.githubusercontent.com/braindigitalis/tutorials-and-howto/master/webhook4.png) 
+
 ## Testing
+
+If you want, you can give it a test by creating a test monitor of type "keyword", pointing to www.google.com and looking for, for example 'sausages' on the homepage. This will always fail, and can be toggled to 'keyword not found' to test that both the up and down events fire on discord as you expect:
+
+![Discord Webhook](https://raw.githubusercontent.com/braindigitalis/tutorials-and-howto/master/webhook5.png) 
+
+If you see events in discord, as above, then all is working, and you're done. You've now successfully set up uptime robot to push events to discord without third party software in between. *Enjoy*!
