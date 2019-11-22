@@ -2,10 +2,12 @@ This tutorial will guide you through how to connect uptime robot to discord, pro
 
 There are many other ways to do this *with* third party services, most commonly by using a simple discord.js bot, or by using something suck as Pushbullet. If you don't feel the need for any such extra system in the way which you either need to pay for or maintain, then read on. This tutorial is for you.
 
-|------|------|
-| Difficulty Level | Easy |
-| Reading Time | Five minutes |
-| Version | 1.0 | 
+
+<table>
+<tr><td>Difficulty Level</td><td>Easy</td></tr>
+<tr><td>Reading Time</td><td>Five minutes</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+</table>
 
 ## Creating the Discord Webhook
 
@@ -35,7 +37,7 @@ This  alert contact sends an embed with a red border and no duration field.
 | Enable Notifications For | Only Down Events |
 | Get SSL expiration reminder notifications | Uncheck this, if available in your plan |
 
-### Post data (JSON format)
+#### Post data (JSON format)
 
 ```js
 {
@@ -69,7 +71,7 @@ This alert contact sends a discord embed with a green border and a duration fiel
 | Enable Notifications For | Only Up Events |
 | Get SSL expiration reminder notifications | Uncheck this, if available in your plan |
 
-### Post data (JSON format)
+#### Post data (JSON format)
 
 ```js
 {
