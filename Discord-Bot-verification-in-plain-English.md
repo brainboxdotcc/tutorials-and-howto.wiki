@@ -1,7 +1,7 @@
 This page is for those of you struggling to understand what to put in the boxes for discord bot verification. This is not intended to be copied as-is, but should be used as a guide to explain what Discord are looking for in your application form and why. If you enter these details correctly
 and your bot is not doing anything underhanded, then you should get approved and verified!
 
-### Application Details
+## Application Details
 
 In this box, describe your bot's features. Be detailed, and describe what it does, who its audience is, and how it does what it does.
 For example for a moderation bot, you'd list what moderation features it has.
