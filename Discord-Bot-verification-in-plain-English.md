@@ -1,5 +1,3 @@
-## Discord Bot Verification Questions in Plain English
-
 This page is for those of you struggling to understand what to put in the boxes for discord bot verification. This is not intended to be copied as-is, but should be used as a guide to explain what Discord are looking for in your application form and why. If you enter these details correctly
 and your bot is not doing anything underhanded, then you should get approved and verified!
 
