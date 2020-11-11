@@ -14,7 +14,7 @@ Here, document what you store from discord and why you store it. For example, yo
 
 In this box, list any databases your bot has inside it that store anything *at all* from discord, including snowflake IDs, usernames, channel names, server names.
 If it comes from discord and you store it, in a file, a database, in redis, in mongodb or SQL, you should list it here. Be detailed and complete.
-Don't put "i don't store anything" unless you really DON'T store anything. **Discord will know!** Very few bots store *nothing*.
+Don't put "i don't store anything" unless you really DON'T store anything. **Discord will know!** Very few bots store *nothing* as this list should also include log files!
 
 
 ### For what purposes do you store it?
