@@ -68,8 +68,9 @@ services and it doesn't harm your application to be up-front about your use of t
 
 ## Privileged intents
 
-If your bot uses privileged intents, you should apply for them. Generally, most bots would make use of the members intent unless they are *stateless*, for example,
-if you dont have any need to be looking up member list details. If you do apply for intents, you should indicate why and this is specific to how your bot operates
+Most bots **do not need intents**. If you do need them, you will know that you need them. Follow this link for [a handy guide about Discord bot intents](https://gist.github.com/advaith1/e69bcc1cdd6d0087322734451f15aa2f).
+
+If you do apply for intents, you should indicate why and this is specific to how your bot operates
 and outside of the scope of this document. For help with if your bot needs the intents or not you should consider visiting the [discord developers server](https://discord.gg/discord-developers).
 
 
