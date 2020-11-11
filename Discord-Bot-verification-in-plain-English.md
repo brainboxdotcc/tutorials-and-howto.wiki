@@ -8,7 +8,7 @@ For example for a moderation bot, you'd list what moderation features it has.
 
 ## Data Collection
 
-Here, document what you store from discord and why you store it. For example, you might be storing nicknames of users - state why. Go into as much detail as possible.
+Here, document what you store from discord and why you store it. For example, you might be storing nicknames of users - state why. Go into as much detail as possible. Remember data you store should be encrypted 'at rest', e.g. an encrypted disk partition would suffice for this.
 
 ### What discord data do you store?
 
@@ -41,7 +41,7 @@ data removal requests from users, **implement something before continuing**!
 
 ### What systems and infrastructure do you use?
 
-You should list here what operating system (and its version), where it's hosted, wether or not it is free hosting, what libraries, programming languages etc you use.
+You should list here what operating system (and its version), where it's hosted (e.g. do you use a VPS? a dedicated server? bot hosting? where?), what libraries, programming languages etc you use, what versions.
 Go into as much detail as possible.
 
 ### How have you secured access to your systems and infrastrucutre?
