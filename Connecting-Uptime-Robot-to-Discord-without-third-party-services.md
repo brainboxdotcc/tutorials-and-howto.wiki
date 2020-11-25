@@ -70,7 +70,7 @@ This alert contact sends a discord embed with a green border and a duration fiel
 
 | Field | Value |
 |-------|-------|
-| URL To Notify | Enter your discord webhook URL, **as-is** without the ``?z&`` | 
+| URL To Notify | Enter your discord webhook URL, followed by `?` **only**. Discord requires a webhook to end with `&` or `?` for some reason. | 
 | Send As JSON | Check this Box |
 | Send default variables as form parameters | Uncheck this box |
 | Enable Notifications For | Only Up Events |
